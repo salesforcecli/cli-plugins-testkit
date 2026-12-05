@@ -1,3 +1,12 @@
+## [5.3.97](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.96...5.3.97) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([455e1b2](https://github.com/salesforcecli/cli-plugins-testkit/commit/455e1b2172378eeb3f9ae32e4c3af8e3a68a6dc1))
+
+
+
 ## [5.3.96](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.95...5.3.96) (2026-11-28)
 
 
