@@ -1,3 +1,12 @@
+## [5.3.98](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.97...5.3.98) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([f30379f](https://github.com/salesforcecli/cli-plugins-testkit/commit/f30379f2e97d52ce282ecab7696b657131d017c6))
+
+
+
 ## [5.3.97](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.96...5.3.97) (2026-12-05)
 
 
