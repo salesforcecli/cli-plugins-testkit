@@ -1,3 +1,12 @@
+## [5.3.100](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.99...5.3.100) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([de6e633](https://github.com/salesforcecli/cli-plugins-testkit/commit/de6e6332814065cd36ad91787b64c0201f984677))
+
+
+
 ## [5.3.99](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.98...5.3.99) (2026-12-12)
 
 
