@@ -1,3 +1,12 @@
+## [5.3.101](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.100...5.3.101) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([187df91](https://github.com/salesforcecli/cli-plugins-testkit/commit/187df91d016573db3ad64bceb7f16ce9e5bf45d3))
+
+
+
 ## [5.3.100](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.99...5.3.100) (2026-12-13)
 
 
