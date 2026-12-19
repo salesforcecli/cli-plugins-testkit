@@ -1,3 +1,12 @@
+## [5.3.102](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.101...5.3.102) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump @types/shelljs from 0.10.0 to 0.10.1 ([25708ee](https://github.com/salesforcecli/cli-plugins-testkit/commit/25708eeabe44048a7e4cb7ae90ec914e6d6d8a0e))
+
+
+
 ## [5.3.101](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.100...5.3.101) (2026-12-16)
 
 
