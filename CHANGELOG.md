@@ -1,3 +1,12 @@
+## [5.3.103](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.102...5.3.103) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/core from 9.6.6 to 9.8.3 ([6f9ec6a](https://github.com/salesforcecli/cli-plugins-testkit/commit/6f9ec6a2622c534d3fb6939c89d00ac4bc0c7695))
+
+
+
 ## [5.3.102](https://github.com/salesforcecli/cli-plugins-testkit/compare/5.3.101...5.3.102) (2026-12-19)
 
 
